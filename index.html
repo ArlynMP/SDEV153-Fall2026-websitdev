@@ -28,67 +28,95 @@
 
   <main>
     <section id="candy-list">
-      <h2>Candy List and Quantity</h2>
+  <h2>Candy List and Quantity</h2>
 
-      <div>
-        <button type="button">Regular M &amp; M's</button>
-        <input type="number" id="regular-mms" name="regular-mms" min="0" max="10" value="0">
-      </div>
+  <div>
+    <label for="regular-mms">Regular M &amp; M's:</label>
+    <input type="number" id="regular-mms" name="regular-mms" min="0" max="10" value="0">
+  </div>
 
-      <p>
-        <button type="button">Peanut M &amp; M's</button>
-        <input type="number" id="peanut-mms" name="peanut-mms" min="0" max="10" value="0">
-      </p>
+  <div>
+    <label for="peanut-mms">Peanut M &amp; M's:</label>
+    <input type="number" id="peanut-mms" name="peanut-mms" min="0" max="10" value="0">
+  </div>
 
-      <p>
-        <button type="button">Snickers</button>
-        <input type="number" id="Snickers" name="Snickers" min="0" max="10" value="0">
-      </p>
+  <div>
+    <label for="snickers">Snickers:</label>
+    <input type="number" id="snickers" name="snickers" min="0" max="10" value="0">
+  </div>
 
-      <p>
-        <button type="button">Milky Way</button>
-        <input type="number" id="milky-way" name="milky-way" min="0" max="10" value="0">
-      </p>
+  <div>
+    <label for="milky-way">Milky Way:</label>
+    <input type="number" id="milky-way" name="milky-way" min="0" max="10" value="0">
+  </div>
 
-      <p>
-        <button type="button">3 Musketeers</button>
-        <input type="number" id="musketeers" name="musketeers" min="0" max="10" value="0">
-      </p>
+  <div>
+    <label for="musketeers">3 Musketeers:</label>
+    <input type="number" id="musketeers" name="musketeers" min="0" max="10" value="0">
+  </div>
 
-      <p>
-        <button type="button">Twix</button>
-        <input type="number" id="twix" name="twix" min="0" max="10" value="0">
-      </p>
+  <div>
+    <label for="twix">Twix:</label>
+    <input type="number" id="twix" name="twix" min="0" max="10" value="0">
+  </div>
 
-      <p>
-        <button type="button">Skittles</button>
-        <input type="number" id="skittles" name="skittles" min="0" max="10" value="0">
-      </p>
+  <div>
+    <label for="skittles">Skittles:</label>
+    <input type="number" id="skittles" name="skittles" min="0" max="10" value="0">
+  </div>
 
-      <p>
-        <button type="button">Welch's Gummy</button>
-        <input type="number" id="welchs" name="welchs" min="0" max="10" value="0">
-      </p>
+  <div>
+    <label for="welchs">Welch's Gummy:</label>
+    <input type="number" id="welchs" name="welchs" min="0" max="10" value="0">
+  </div>
 
-      <p>
-        <button type="button">Starburst</button>
-        <input type="number" id="starburst" name="starburst" min="0" max="10" value="0">
-      </p>
-    </section>
+  <div>
+    <label for="starburst">Starburst:</label>
+    <input type="number" id="starburst" name="starburst" min="0" max="10" value="0">
+  </div>
 
-    <section id="history">
-      <h2>Candy List History</h2>
-      <ol>
-        <li>Twix (1pc) = 7 g/CHO</li>
-        <li>Milky Way (1pc) = 6 g/CHO</li>
-      </ol>
-    </section>
+  <button type="button" id="add-candy">Add to History</button>
 
-    <section id="totals">
-      <h2>Carbohydrate Total</h2>
-      <p>Candy totals = 13 g of Carbohydrates or CHO</p>
-      <button type="button">CLEAR ALL</button>
-    </section>
+</section>
+<section id="history">
+  <h2>Candy List History</h2>
+  <ol id="history-list">
+  </ol>
+</section>
+
+<section id="totals">
+  <h2>Carbohydrate Total</h2>
+  <p id="carb-total">Candy totals = 0 g of carbohydrates (CHO)</p>
+  <button type="button" id="clear-all">CLEAR ALL</button>
+</section>
+
+<section id="how-it-works">
+  <h2>How Sweet Count Works</h2>
+
+  <p>
+    Enter the number of candy pieces you want to count.
+    Sweet Count calculates the carbohydrates based on
+    the amount per piece.
+  </p>
+
+  <p>
+    <strong>Number of pieces × carbohydrates per piece
+    = carbohydrate total</strong>
+  </p>
+
+  <p>
+    Example: If one Twix mini contains 7g of carbohydrates
+    and you enter 3 pieces:
+  </p>
+
+  <p><strong>3 × 7 = 21g CHO</strong></p>
+
+  <p>
+    Nutrition values are estimates. Always verify product labels.
+  </p>
+</section>
+
+
   </main>
 
   <footer>
@@ -97,5 +125,6 @@
     <p><strong>***Disclaimer: Nutrition values are general estimates. This tool is not intended for medical use or calculating insulin boluses. Always verify nutrition labels and consult a healthcare provider.***</strong></p>
   </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
