@@ -22,14 +22,14 @@
       <a href="#dashboard">Dashboard</a>
       <a href="#candy-list">Candy List</a>
       <a href="#carb-guide">Carb Guide</a>
-      <a href="#settings">Settings</a>
     </div>
   </nav>
 
   <main>
-    <section id="candy-list">
+<section id="candy-list">
   <h2>Candy List and Quantity</h2>
-
+  //create candy form
+  <form id="candy-form">
   <div>
     <label for="regular-mms">Regular M &amp; M's:</label>
     <input type="number" id="regular-mms" name="regular-mms" min="0" max="10" value="0">
@@ -75,9 +75,49 @@
     <input type="number" id="starburst" name="starburst" min="0" max="10" value="0">
   </div>
 
-  <button type="button" id="add-candy">Add to History</button>
-
+  <button type="submit" id="add-candy">Add to History</button>
+  </form>
 </section>
+
+<section id="carb-reference">
+  <h2>Candy Carb Reference</h2>
+
+  <p>Estimated carbohydrate amounts for demonstration.
+  Check product packaging for current nutrition information.</p>
+
+  <table class="carb-table">
+    <tr>
+      <th scope="col">Candy</th>
+      <th scope="col">Quantity</th>
+      <th scope="col">Estimated Carbs</th>
+    </tr>
+
+    <tr>
+      <td>Regular M&amp;M's </td>
+      <td>1 piece</td>
+      <td>1 g</td>
+    </tr>
+
+    <tr>
+      <td>Milky Way Mini </td>
+      <td>1 piece</td>
+      <td>6 g</td>
+    </tr>
+
+    <tr>
+      <td>Skittles</td>
+      <td>1 piece</td>
+      <td>1 g</td>
+    </tr>
+
+    <tr>
+      <td>Starburst</td>
+      <td>1 piece</td>
+      <td>4 g</td>
+    </tr>
+  </table>
+</section>
+
 <section id="history">
   <h2>Candy List History</h2>
   <ol id="history-list">

@@ -133,5 +133,26 @@ header, main, footer {
     flex-direction: column;
     text-align: center;
   }
+  /* Candy Carb Reference Table */
+.carb-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.carb-table th,
+.carb-table td {
+  padding: 12px 18px;
+  text-align: left;
+}
+
+.carb-table th:first-child,
+.carb-table td:first-child {
+  width: 50%;
+}
+
+.carb-table th {
+  background-color: #e8f2ff;
+}
 }
 }

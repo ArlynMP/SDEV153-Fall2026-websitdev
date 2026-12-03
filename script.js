@@ -73,6 +73,9 @@ function clearAll() {
 }
 
 // Connect buttons to functions
-document.getElementById("add-candy").addEventListener("click", addCandy);
+document.getElementById("candy-form").addEventListener("submit", function(event) {
+  event.preventDefault();
+  addCandy();
+});
 
 document.getElementById("clear-all").addEventListener("click", clearAll);
