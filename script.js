@@ -1,10 +1,10 @@
 
 // Candy names, input IDs, and carbohydrate amounts
 let candies = [
-  { name: "Regular M&M's", id: "regular-mms", carbs: 1 },
+  { name: "Regular M&M's", id: "regular-mms", carbs: 10 },
   { name: "Milky Way Mini", id: "milky-way", carbs: 6 },
-  { name: "Skittles", id: "skittles", carbs: 1 },
-  { name: "Starburst", id: "starburst", carbs: 4 }
+  { name: "Skittles", id: "skittles", carbs: 14 },
+  { name: "Welch's Fruit Snacks", id: "welchs-fruit-snacks", carbs: 17 }
 ];
 
 let totalCarbs = 0;

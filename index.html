@@ -29,29 +29,37 @@
   <h2>Candy List and Quantity</h2>
   <!--create candy form-->
   <form id="candy-form">
-    <div>
+    <div class="candy-input-row">
     <label for="regular-mms">Regular M &amp; M's:</label>
     <input type="number" id="regular-mms" name="regular-mms" min="0" max="10" value="0">
   </div>
 
-  <div>
+  <div class="candy-input-row">
     <label for="milky-way">Milky Way Mini:</label>
     <input type="number" id="milky-way" name="milky-way" min="0" max="10" value="0">
   </div>
 
-  <div>
+  <div class="candy-input-row">
     <label for="skittles">Skittles:</label>
     <input type="number" id="skittles" name="skittles" min="0" max="10" value="0">
   </div>
 
-  <div>
-    <label for="starburst">Starburst:</label>
-    <input type="number" id="starburst" name="starburst" min="0" max="10" value="0">
+  <div class="candy-input-row">
+    <label for="welchs-fruit-snacks">Welch's Fruit Snacks:</label>
+    <input type="number" id="welchs-fruit-snacks" name="welchs-fruit-snacks" min="0" max="10" value="0">
   </div>
 
   <button type="submit" id="add-candy">Add to History</button>
   </form>
 </section>
+
+  <!-- Serving limit note -->
+  <p class="serving-note">
+  Quantity limit: Each candy is limited to 10 servings per calculation.
+  This is a calculator restriction, not a recommended serving amount.
+  It keeps the calculation focused on reasonable portions rather
+  than unusually large quantities.
+  </p>
 
 <section id="carb-reference">
   <h2>Candy Carb Reference</h2>
@@ -66,31 +74,27 @@
       <th scope="col">Estimated Carbs</th>
     </tr>
 
-    <tr>
-      <td>Regular M&amp;M's </td>
-      <td>1 piece</td>
-      <td>1 g</td>
-    </tr>
+<td>1 packet (13.5 g)</td>
+  <td>10 g</td>
+</tr>
 
-    <tr>
-      <td>Milky Way Mini </td>
-      <td>1 piece</td>
-      <td>6 g</td>
-    </tr>
+<tr>
+  <td>Milky Way Mini</td>
+  <td>1 mini (8.5 g)</td>
+  <td>6 g</td>
+</tr>
 
-    <tr>
-      <td>Skittles</td>
-      <td>1 piece</td>
-      <td>1 g</td>
-    </tr>
+<tr>
+  <td>Skittles</td>
+  <td>1 pouch (15 g)</td>
+  <td>14 g</td>
+</tr>
 
-    <tr>
-      <td>Starburst</td>
-      <td>1 piece</td>
-      <td>4 g</td>
-    </tr>
-  </table>
-</section>
+<tr>
+  <td>Welch's Fruit Snacks</td>
+  <td>1 pouch (22.7 g / 0.8 oz)</td>
+  <td>17 g</td>
+</tr>
 
 <section id="history">
   <h2>Candy List History</h2>
@@ -105,12 +109,13 @@
 </section>
 
 <section id="how-it-works">
+  <img src="iconcandypurple.png" alt="Purple candy icon" class="candy-icon">
   <h2>How Sweet Count Works</h2>
 
   <p>
-    Enter the number of candy pieces you want to count.
+    Enter the number of servings you want to count.
     Sweet Count calculates the carbohydrates based on
-    the amount per piece.
+    the serving sizes listed in the Candy Carb Reference.
   </p>
 
   <p>
@@ -118,12 +123,12 @@
     = carbohydrate total</strong>
   </p>
 
-  <p>
-    Example: If one Twix mini contains 7g of carbohydrates
-    and you enter 3 pieces:
-  </p>
+<p>
+  Example: If one pouch of Skittles contains 14 g of carbohydrates
+  and you enter 3 servings:
+</p>
 
-  <p><strong>3 × 7 = 21g CHO</strong></p>
+<p><strong>3 × 14 = 42 g CHO</strong></p>
 
   <p>
     Nutrition values are estimates. Always verify product labels.

@@ -1,3 +1,4 @@
+
 body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
@@ -11,23 +12,24 @@ span {
   padding-right: 5px;
 }
 
-/* Moves the title to the left and the circle to the top right */
+/* Header */
 .site-header {
   background-color: #dce9f9;
   border: 2px solid #333;
   padding: 1rem 1.5rem;
   display: flex;
-  flex-direction: column;    /* Stacks the title row above the nav row */
+  flex-direction: column;
   gap: 1rem;
 }
 
-/* Keeps Title on the left and CCC circle on the right */
+/* Title and logo alignment */
 .header-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-/* Centers the letters "CCC" inside the circle */
+
+/* CCC logo */
 .logo-circle {
   width: 80px;
   height: 80px;
@@ -35,7 +37,7 @@ span {
   border: 2px solid #333;
   border-radius: 50%;
   display: flex;
-  justify-content: center;   /* Changed back to center */
+  justify-content: center;
   align-items: center;
   font-size: 1.5rem;
   font-weight: bold;
@@ -54,7 +56,8 @@ span {
   margin-bottom: 0.75rem;
   font-size: 1.1rem;
 }
-/* Centers all 4 navigation buttons in a neat row */
+
+/* Navigation buttons */
 .nav-links {
   display: flex;
   justify-content: center;
@@ -71,37 +74,17 @@ span {
   padding: 0.75rem 1.25rem;
   background-color: #ffffff;
 }
+
 .nav-links a:hover {
   background-color: #c0ff82;
 }
+
+/* Main page layout */
 header, main, footer {
   max-width: 800px;
   margin: 0 auto 20px auto;
 }
-/* MOBILE VERSION */
-@media (max-width: 600px) {
-  .nav-links {
-    flex-direction: column;
-  }
 
-  .nav-links a {
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .header-top {
-    flex-direction: column;
-    text-align: center;
-  }
-  /* How Sweet Count Works - smaller text */
-#how-it-works {
-  font-size: 0.85rem;
-  line-height: 1.4;
-}
-
-#how-it-works h2 {
-  font-size: 1.1rem;
-}
 /* Carbohydrate Total */
 #totals {
   background-color: #e8f2ff;
@@ -120,40 +103,6 @@ header, main, footer {
   font-weight: bold;
 }
 
-  .nav-links {
-    flex-direction: column;
-  }
-
-  .nav-links a {
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .header-top {
-    flex-direction: column;
-    text-align: center;
-  }
-  /* Candy Carb Reference Table */
-.carb-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 15px;
-}
-
-.carb-table th,
-.carb-table td {
-  padding: 12px 18px;
-  text-align: left;
-}
-
-.carb-table th:first-child,
-.carb-table td:first-child {
-  width: 50%;
-}
-
-.carb-table th {
-  background-color: #e8f2ff;
-}
 /* Candy Carb Reference Table */
 .carb-table {
   width: 100%;
@@ -175,5 +124,44 @@ header, main, footer {
 .carb-table th {
   background-color: #e8f2ff;
 }
+
+/* Align candy names and quantity inputs */
+.candy-input-row {
+  display: grid;
+  grid-template-columns: 1fr 80px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
 }
+
+.candy-input-row input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* How Sweet Count Works */
+#how-it-works {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+#how-it-works h2 {
+  font-size: 1.1rem;
+}
+
+/* MOBILE VERSION */
+@media (max-width: 600px) {
+  .nav-links {
+    flex-direction: column;
+  }
+
+  .nav-links a {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .header-top {
+    flex-direction: column;
+    text-align: center;
+  }
 }
