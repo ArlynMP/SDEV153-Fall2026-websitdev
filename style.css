@@ -148,6 +148,37 @@ header, main, footer {
 #how-it-works h2 {
   font-size: 1.1rem;
 }
+/* Header title and candy icon */
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.candy-icon {
+  width: 60px;
+  height: auto;
+}
+/* Subtle candy background watermark */
+body {
+  position: relative;
+  isolation: isolate;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 35%;
+  right: 8%;
+  width: 220px;
+  height: 220px;
+  background-image: url("iconcandypurple.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0.08;
+  pointer-events: none;
+  z-index: -1;
+}
 
 /* MOBILE VERSION */
 @media (max-width: 600px) {
@@ -164,4 +195,5 @@ header, main, footer {
     flex-direction: column;
     text-align: center;
   }
+
 }
