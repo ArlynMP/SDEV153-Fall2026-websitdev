@@ -45,14 +45,20 @@ function addCandy() {
     }
   }
 
-  if (foundCandy == false) {
+   if (foundCandy == false) {
     alert("Please enter a candy quantity first.");
   }
 
   document.getElementById("carb-total").textContent =
     "Candy totals = " + totalCarbs + " g CHO";
-}
 
+  if (foundCandy == true) {
+    document.getElementById("history-list").scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  }
+}
 // Clear the history and total
 function clearAll() {
   totalCarbs = 0;
