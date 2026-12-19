@@ -172,7 +172,7 @@ header, main, footer {
   height: auto;
 }
 .feature-image {
-  max-width: 100%;
+  max-width: 50%;
   height: auto;
   display: block;
   margin: 15px auto;
