@@ -45,7 +45,11 @@ span {
   letter-spacing: 2px;
   color: #333;
 }
-
+.site-logo {
+  width: 100px;
+  height: auto;
+  display: block;
+}
 .site-nav {
   padding-top: 0.5rem;
   border-top: 1px;
