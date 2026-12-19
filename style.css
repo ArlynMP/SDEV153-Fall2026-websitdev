@@ -171,6 +171,12 @@ header, main, footer {
   width: 60px;
   height: auto;
 }
+.feature-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+}
 /* Subtle candy background watermark */
 body {
   position: relative;
